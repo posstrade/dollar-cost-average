@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Possessed Trades | Mastery Unleashed</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Inter:wght@400;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2 { font-family: 'Oswald', sans-serif; text-transform: uppercase; }
+        .accent-red { color: #ff0000; }
+        .bg-dark { background-color: #0a0a0a; }
+    </style>
+</head>
+<body class="bg-dark text-white">
+
+    <nav class="p-6 flex justify-between items-center border-b border-gray-800">
+        <div class="text-2xl font-bold tracking-tighter">POSSESSED<span class="accent-red">TRADES</span></div>
+        <div class="space-x-6 hidden md:block">
+            <a href="#services" class="hover:text-red-500 transition">Services</a>
+            <a href="#about" class="hover:text-red-500 transition">About</a>
+            <a href="#contact" class="bg-red-600 px-5 py-2 rounded-full font-bold hover:bg-red-700 transition">Get a Quote</a>
+        </div>
+    </nav>
+
+    <header class="py-24 px-6 text-center">
+        <h1 class="text-6xl md:text-8xl mb-4">Unnatural <span class="accent-red">Precision.</span></h1>
+        <p class="text-gray-400 text-xl max-w-2xl mx-auto mb-8">Whether it's construction, repair, or custom fabrication, we work like we're possessed by perfection.</p>
+        <a href="#contact" class="inline-block bg-white text-black px-10 py-4 font-bold text-lg hover:bg-red-600 hover:text-white transition">Book Your Project</a>
+    </header>
+
+    <section id="services" class="py-20 bg-zinc-900 px-6">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl mb-12 border-l-4 border-red-600 pl-4">Our Expertise</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="p-8 border border-gray-800 hover:border-red-600 transition">
+                    <h3 class="text-xl font-bold mb-4">Master Fabrication</h3>
+                    <p class="text-gray-400">Custom metal and woodwork designed to outlast the competition.</p>
+                </div>
+                <div class="p-8 border border-gray-800 hover:border-red-600 transition">
+                    <h3 class="text-xl font-bold mb-4">Elite Contracting</h3>
+                    <p class="text-gray-400">Residential and commercial builds managed with haunting efficiency.</p>
+                </div>
+                <div class="p-8 border border-gray-800 hover:border-red-600 transition">
+                    <h3 class="text-xl font-bold mb-4">Specialty Repairs</h3>
+                    <p class="text-gray-400">Solving the "impossible" problems other trades won't touch.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-20 px-6 text-center">
+        <h2 class="text-4xl mb-4">Summon Us</h2>
+        <p class="text-gray-400 mb-10">Tell us about your project and get a response within 24 hours.</p>
+        <form class="max-w-md mx-auto space-y-4">
+            <input type="text" placeholder="Your Name" class="w-full p-4 bg-zinc-800 border border-gray-700 focus:border-red-600 outline-none">
+            <input type="email" placeholder="Email Address" class="w-full p-4 bg-zinc-800 border border-gray-700 focus:border-red-600 outline-none">
+            <textarea placeholder="Project Details" rows="4" class="w-full p-4 bg-zinc-800 border border-gray-700 focus:border-red-600 outline-none"></textarea>
+            <button class="w-full bg-red-600 py-4 font-bold uppercase tracking-widest hover:bg-red-700 transition">Send Message</button>
+        </form>
+    </section>
+
+    <footer class="p-10 border-t border-gray-800 text-center text-gray-500 text-sm">
+        &copy; 2026 Possessed Trades. All Rights Reserved. Built for the bold.
+    </footer>
+
+</body>
+</html>
